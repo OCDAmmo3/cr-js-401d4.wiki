@@ -1,29 +1,29 @@
- https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-01:-Node-Ecosystems
+[Node Ecosystems](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-01:-Node-Ecosystems)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-2:-Functional-Programming
+[Functional Programming](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-2:-Functional-Programming)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-2:-Functional-Programming
+[Async Functions](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-3:-Async)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-4:-Data-Modeling
+[Data Modeling](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-4:-Data-Modeling)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-5:-NoSQL-Data-Modeling
+[NoSQL Data Modeling](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-5:-NoSQL-Data-Modeling)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-6:-HTTP-and-REST
+[HTTP and REST](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-6:-HTTP-and-REST)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-7:-Express
+[Express](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-7:-Express)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-8:-Express-Routing-&-Connected-API
+[Express Routing and API](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-8:-Express-Routing-&-Connected-API)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-9:-API-Server
+[API Server](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-9:-API-Server)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-11:-Authentication
+[Authentication](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-11:-Authentication)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-12:-OAuth
+[OAuth](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-12:-OAuth)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-13:-Bearer-Authorization
+[Bearer Authorization](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-13:-Bearer-Authorization)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-14:-Access-Control
+[Access Control](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-14:-Access-Control)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-16:-Event-Driven-Applications
+[Event Driven Applications](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-16:-Event-Driven-Applications)
 
-https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-17:-TCP-Servers
+[TCP Servers](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-17:-TCP-Servers)
