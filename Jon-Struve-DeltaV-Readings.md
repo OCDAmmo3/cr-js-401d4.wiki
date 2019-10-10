@@ -27,3 +27,5 @@
 [Event Driven Applications](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-16:-Event-Driven-Applications)
 
 [TCP Servers](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-17:-TCP-Servers)
+
+[NameSpaces and Rooms](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-19:-Namespaces-and-Rooms)
