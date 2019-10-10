@@ -1,0 +1,5 @@
+The basis for all of this is that you don't always have to communicate with everybody. You can communicate with only one "room" at a time. That room can be a certain connection, a certain group of connections, or almost everybody. What makes this interesting is that you can have multiple rooms going at the same time. One message can be sent to this room, and a completely different message sent out to another room. Sure, you can just send the same message to everybody, but with rooms, the messages can be a lot more personalized to the user, can make for interactions between users, and just makes the website as a whole a lot more interactive. With that said, the implementation isn't really complicated at all. You go for the same things as the socket io stuff before, but you connect another "room" using
+
+    socket.on('/your-namespace')
+
+And then when you want to refer to it only, you'd have a command that is set to emit only to that namespace.
