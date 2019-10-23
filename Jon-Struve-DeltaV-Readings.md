@@ -33,3 +33,5 @@
 [Component Based UI](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-26:-Component-Based-UI)
 
 [React Testing and Deployment](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-27:-React-Testing-and-Deployment)
+
+[Props and State](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-28:-Props-and-State)
