@@ -37,3 +37,5 @@
 [Props and State](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-28:-Props-and-State)
 
 [Component Composition](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-29:-Component-Composition)
+
+[Hooks API](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-31:-Hooks-API)
