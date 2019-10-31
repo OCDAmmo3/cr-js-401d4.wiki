@@ -41,3 +41,5 @@
 [Hooks API](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-31:-Hooks-API)
 
 [Custom Hooks](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-32:-Custom-Hooks---Socket-and-Fetch)
+
+[React RBAC](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-34:-React-Auth)
