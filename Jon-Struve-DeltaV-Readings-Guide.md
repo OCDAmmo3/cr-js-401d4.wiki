@@ -48,4 +48,4 @@
 
 [Read 37: Dynamic Forms](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-37:-Dynamic-Forms)
 
-[Read 38:
+[Read 38: Remote APIs](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-38:-Remote-APIs)
