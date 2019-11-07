@@ -45,3 +45,7 @@
 [Read 34: React RBAC](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-34:-React-Auth)
 
 [Read 36: Application State](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-36:-Application-State)
+
+[Read 37: Dynamic Forms](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-37:-Dynamic-Forms)
+
+[Read 38:
