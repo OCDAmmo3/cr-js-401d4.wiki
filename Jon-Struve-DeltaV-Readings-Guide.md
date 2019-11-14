@@ -55,3 +55,5 @@
 [Read 41: React Native](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-41:-React-Native)
 
 [Read 42: React Native Advanced](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-42:-React-Native-Advanced)
+
+[Read 43: Next and Gatsby](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-43:-Next-and-Gatsby)
