@@ -53,3 +53,5 @@
 [Read 39: Combined Reducers](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-39:-Combined-Reducers)
 
 [Read 41: React Native](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-41:-React-Native)
+
+[Read 42: React Native Advanced](https://github.com/OCDAmmo3/cr-js-401d4/wiki/Read-42:-React-Native-Advanced)
